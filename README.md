@@ -13,7 +13,7 @@ Verified CDN packages, safe FastFlags, Discord Rich Presence, read-only server r
 
 <br>
 
-<img src="assets/screenshot.png" alt="HyperLaunch UI Preview" width="850">
+<img src="assets/image.png" alt="HyperLaunch UI Preview" width="850">
 
 </div>
 
