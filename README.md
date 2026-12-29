@@ -46,7 +46,7 @@ HyperLaunch is built strictly around Roblox's Terms of Service and Hyperion/Byfr
 ## 📥 Installation
 
 1. Go to the [**Releases**](../../releases) page.
-2. Download the latest `HyperLaunch.exe` (or installer).
+2. Download the latest `HyperLaunch.exe` 
 3. Run it and enjoy a faster, cleaner Roblox launch experience.
 
 ---
