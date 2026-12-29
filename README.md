@@ -54,6 +54,8 @@ HyperLaunch is built strictly around Roblox's Terms of Service and Hyperion/Byfr
 ## 🛠️ Building from Source
 
 ```bash
-git clone [https://github.com/JackTheThomp/HyperLaunch.git](https://github.com/JackTheThomp/HyperLaunch.git)
+git clone https://github.com/JackTheThomp/HyperLaunch.git
 cd HyperLaunch
-# Add your build command here (e.g., dotnet build -c Release)
+npm install
+npm run tauri build
+
